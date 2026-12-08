@@ -1,9 +1,4 @@
-\begin{figure}
-	\centering
-	\includegraphics[width=0.7\linewidth]{RBIElogo}
-	\caption{}
-	\label{fig:rbielogo}
-\end{figure}
+
 % Font shape
 \NeedsTeXFormat{LaTeX2e}[1995/12/01] 
 

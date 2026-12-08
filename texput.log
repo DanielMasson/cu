@@ -1,18 +1,18 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.10.13)  31 OCT 2026 15:18
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.10.13)  8 DEC 2026 17:13
 entering extended mode
  \write18 enabled.
  %&-line parsing enabled.
-**refs.tex
+**rbie2026.tex
 
 ! Emergency stop.
-<*> refs.tex
-            
+<*> rbie2026.tex
+                
 *** (job aborted, file error in nonstop mode)
 
  
 Here is how much of TeX's memory you used:
  2 strings out of 467696
- 14 string characters out of 5420310
+ 18 string characters out of 5420310
  431019 words of memory out of 5000000
  29301 multiletter control sequences out of 15000+600000
  628489 words of font info for 40 fonts, out of 8000000 for 9000
