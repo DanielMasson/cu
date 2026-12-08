@@ -1,0 +1,368 @@
+\begin{thebibliography}{}
+
+\bibitem[{American Mathematical Society}(2021)]{AMS2021handbook}
+{American Mathematical Society} (2021).
+\newblock {AMS Author Handbook: Journal Classes}.
+\newblock American Mathematical Society.
+\newblock Disponível em:
+  \url{https://www.ams.org/arc/handbook/handbook-journals.pdf}.
+
+\bibitem[{APA Style Team}(2020)]{APAStyleTeam2020coronavirus}
+{APA Style Team} (2020).
+\newblock Free access to the {Publication Manual} and other resources during
+  the coronavirus pandemic.
+\newblock APA Style Blog:
+  \url{https://apastyle.apa.org/blog/coronavirus-response}.
+
+\bibitem[Aranha \& Reis(2020)]{mpcie_vol2_cap2_experimentos}
+Aranha, E. \& Reis, T. (2020).
+\newblock Delineamentos experimentais em {I}nformática na {E}ducação.
+\newblock In Jaques, P.~A., Siqueira, S., Bittencourt, I.~I., \& Pimentel, M.,
+  editors, {\em Metodologia de Pesquisa Científica em Informática na
+  Educação: Abordagem Quantitativa}, n.~2 in Série Metodologia de Pesquisa
+  em Informática na Educação. SBC, Porto Alegre.
+
+\bibitem[Bispo~Jr. {\em et~al}.(2020)]{Bispo2020}
+Bispo~Jr., E.~L., Raabe, A., Matos, E., Maschio, E., Barbosa, E.~F., Carvalho,
+  L.~G., Bittencourt, R.~A., Duran, R.~S., \& Falcão, T.~P. (2020).
+\newblock Tecnologias na educação em computação: Primeiros referenciais.
+\newblock {\em Revista Brasileira de Informática na Educação}, 28:509--527.
+  DOI:
+  \textcolor{darkblue}{\href{https://doi.org/10.5753/rbie.2020.28.0.509}{10.5753/rbie.2020.28.0.509}}.
+
+\bibitem[Bittencourt \& Isotani(2018)]{Bittencourt_Isotani_2018_Evidencias}
+Bittencourt, I.~I. \& Isotani, S. (2018).
+\newblock {I}nformática na {E}ducação baseada em evidências: Um manifesto.
+\newblock {\em Revista Brasileira de Informática na Educação (RBIE)},
+  26:108--119. DOI:
+  \textcolor{darkblue}{\href{https://doi.org/10.5753/RBIE.2018.26.03.108}{10.5753/RBIE.2018.26.03.108}}.
+
+\bibitem[{Brasil}(1990)]{ECA1990}
+{Brasil} (1990).
+\newblock Lei n.º 8.069, de 13 de julho de 1990 — estatuto da criança e do
+  adolescente ({ECA}).
+\newblock Diário Oficial da União,
+  \url{https://www.planalto.gov.br/ccivil_03/leis/l8069.htm}.
+
+\bibitem[{Brasil}(2018)]{LGPD2018}
+{Brasil} (2018).
+\newblock Lei n.º 13.709, de 14 de agosto de 2018 — lei geral de proteção
+  de dados pessoais ({LGPD}).
+\newblock Diário Oficial da União,
+  \url{https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm}.
+
+\bibitem[{Brasil}(2024)]{brasil2024lei14874}
+{Brasil} (2024).
+\newblock Lei n.º 14.874, de 28 de maio de 2024: dispõe sobre a pesquisa com
+  seres humanos e institui o sistema nacional de Ética em pesquisa com seres
+  humanos.
+\newblock Diário Oficial da União,
+  \url{https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14874.htm}.
+
+\bibitem[{Brasil}(2025)]{brasil2025decreto12651}
+{Brasil} (2025).
+\newblock Decreto n.º 12.651, de 7 de outubro de 2025: regulamenta a lei n.º
+  14.874, de 28 de maio de 2024.
+\newblock Diário Oficial da União,
+  \url{https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12651.htm}.
+
+\bibitem[Castro~Filho {\em et~al}.(2021)]{mpcie_vol3_cap1_estudo_caso}
+Castro~Filho, J.~A., Freire, R.~S., \& Maia, D.~L. (2021).
+\newblock Estudo de caso como método de pesquisa em {I}nformática na
+  {E}ducação.
+\newblock In Pimentel, M. \& Santos, E.~O., editors, {\em Metodologia de
+  Pesquisa Científica em Informática na Educação: Abordagem Qualitativa},
+  n.~3 in Série Metodologia de Pesquisa em Informática na Educação. SBC,
+  Porto Alegre.
+
+\bibitem[Coelho {\em et~al}.(2020)]{mpcie_vol2_cap6_questionarios}
+Coelho, J. A. P.~M., Souza, G. H.~S., \& Albuquerque, J. (2020).
+\newblock Desenvolvimento de questionários e aplicação na pesquisa em
+  {I}nformática na {E}ducação.
+\newblock In Jaques, P.~A., Siqueira, S., Bittencourt, I.~I., \& Pimentel, M.,
+  editors, {\em Metodologia de Pesquisa Científica em Informática na
+  Educação: Abordagem Quantitativa}, n.~2 in Série Metodologia de Pesquisa
+  em Informática na Educação. SBC, Porto Alegre.
+
+\bibitem[Cohen(1960)]{Cohen1960}
+Cohen, J. (1960).
+\newblock A coefficient of agreement for nominal scales.
+\newblock {\em Educational and Psychological Measurement}, 20(1):37--46. DOI:
+  \textcolor{darkblue}{\href{https://doi.org/10.1177/001316446002000104}{10.1177/001316446002000104}}.
+
+\bibitem[Cohen(1988)]{Cohen1988}
+Cohen, J. (1988).
+\newblock {\em Statistical Power Analysis for the Behavioral Sciences}.
+\newblock Lawrence Erlbaum Associates, Hillsdale, NJ, 2 edition.
+
+\bibitem[Cole(2015)]{Cole_too_many_digits}
+Cole, T.~J. (2015).
+\newblock Too many digits: the presentation of numerical data.
+\newblock {\em Archives of Disease in Childhood}, 100(7):608--609. DOI:
+  \textcolor{darkblue}{\href{https://doi.org/10.1136/archdischild-2014-307149}{10.1136/archdischild-2014-307149}}.
+
+\bibitem[{Conselho Nacional de Sa{\'u}de}(2012)]{cns2012resolucao466}
+{Conselho Nacional de Sa{\'u}de} (2012).
+\newblock Resolução n{\textordmasculine} 466, de 12 de dezembro de 2012.
+\newblock
+  \url{https://bvsms.saude.gov.br/bvs/saudelegis/cns/2013/res0466_12_12_2012.html}.
+
+\bibitem[{Conselho Nacional de Sa{\'u}de}(2016)]{cns2016resolucao510}
+{Conselho Nacional de Sa{\'u}de} (2016).
+\newblock Resolução n{\textordmasculine} 510, de 7 de abril de 2016.
+\newblock
+  \url{https://www.gov.br/conselho-nacional-de-saude/pt-br/atos-normativos/resolucoes/2016/resolucao-no-510.pdf}.
+
+\bibitem[Creswell \& Creswell(2023)]{creswell2023research}
+Creswell, J.~W. \& Creswell, J.~D. (2023).
+\newblock {\em Research Design: Qualitative, Quantitative, and Mixed Methods
+  Approaches}.
+\newblock SAGE Publications, Los Angeles, 6th edition.
+
+\bibitem[Dermeval {\em et~al}.(2020)]{mpcie_vol2_cap3_rsl}
+Dermeval, D., Coelho, J. A. P.~M., \& Bittencourt, I.~I. (2020).
+\newblock Mapeamento sistemático e revisão sistemática da literatura em
+  {I}nformática na {E}ducação.
+\newblock In Jaques, P.~A., Siqueira, S., Bittencourt, I.~I., \& Pimentel, M.,
+  editors, {\em Metodologia de Pesquisa Científica em Informática na
+  Educação: Abordagem Quantitativa}, n.~2 in Série Metodologia de Pesquisa
+  em Informática na Educação. SBC, Porto Alegre.
+
+\bibitem[Ecarnot {\em et~al}.(2015)]{ecarnort_writing_article_2015}
+Ecarnot, F., Seronde, M.-F., Chopard, R., Schiele, F., \& Meneveau, N. (2015).
+\newblock Writing a scientific article: A step-by-step guide for beginners.
+\newblock {\em European Geriatric Medicine}, 6(6):573--579. DOI:
+  \textcolor{darkblue}{\href{https://doi.org/https://doi.org/10.1016/j.eurger.2015.08.005}{https://doi.org/10.1016/j.eurger.2015.08.005}}.
+
+\bibitem[{European Parliament and Council of the European
+  Union}(2016)]{GDPR2016}
+{European Parliament and Council of the European Union} (2016).
+\newblock Regulation ({EU}) 2016/679 of the {European Parliament} and of the
+  {Council} of 27 april 2016 on the protection of natural persons with regard
+  to the processing of personal data ({GDPR}).
+\newblock \url{https://eur-lex.europa.eu/eli/reg/2016/679/oj}.
+
+\bibitem[Filippo {\em et~al}.(2021)]{mpcie_vol3_cap2_pesquisa_acao}
+Filippo, D., Roque, G., \& Pedrosa, S. (2021).
+\newblock Pesquisa-ação: possibilidades para a informática educativa.
+\newblock In Pimentel, M. \& Santos, E.~O., editors, {\em Metodologia de
+  Pesquisa Científica em Informática na Educação: Abordagem Qualitativa},
+  n.~3 in Série Metodologia de Pesquisa em Informática na Educação. SBC,
+  Porto Alegre.
+
+\bibitem[Francisco {\em et~al}.(2021)]{mpcie_vol3_cap9_analise_conteudo}
+Francisco, D.~J., Azevêdo, E. M.~S., Ferreira, A.~R., \& Caitano, A.~R.
+  (2021).
+\newblock Análise de conteúdo: como podemos analisar dados no campo da
+  educação e tecnologias.
+\newblock In Pimentel, M. \& Santos, E.~O., editors, {\em Metodologia de
+  Pesquisa Científica em Informática na Educação: Abordagem Qualitativa},
+  n.~3 in Série Metodologia de Pesquisa em Informática na Educação. SBC,
+  Porto Alegre.
+
+\bibitem[Fronza(2020)]{mpcie_vol1_cap7_etica}
+Fronza, C.~A. (2020).
+\newblock Submissão de projeto de pesquisa ao {C}omitê de {É}tica: da
+  {P}lataforma {B}rasil ao parecer consubstanciado.
+\newblock In Jaques, P.~A., Pimentel, M., Siqueira, S., \& Bittencourt, I.~I.,
+  editors, {\em Metodologia de Pesquisa Científica em Informática na
+  Educação: Concepção de Pesquisa}, n.~1 in Série Metodologia de Pesquisa
+  em Informática na Educação. SBC, Porto Alegre.
+
+\bibitem[Gomes \& Gomes(2020)]{mpcie_vol1_cap4_tipos_pesquisa}
+Gomes, A.~S. \& Gomes, C. R.~A. (2020).
+\newblock Classificação dos tipos de pesquisa em {I}nformática na
+  {E}ducação.
+\newblock In Jaques, P.~A., Pimentel, M., Siqueira, S., \& Bittencourt, I.~I.,
+  editors, {\em Metodologia de Pesquisa Científica em Informática na
+  Educação: Concepção de Pesquisa}, n.~1 in Série Metodologia de Pesquisa
+  em Informática na Educação. SBC, Porto Alegre.
+
+\bibitem[Herbst {\em et~al}.(2024)]{herbst2024structuring}
+Herbst, E., Kopf, S., G{\"u}nther, D., \& {AGA Research Committee} (2024).
+\newblock Structuring a scientific publication—what authors should pay
+  attention to.
+\newblock {\em Arthroskopie}, 37:262--267. DOI:
+  \textcolor{darkblue}{\href{https://doi.org/10.1007/s00142-024-00689-4}{10.1007/s00142-024-00689-4}}.
+
+\bibitem[Higham(2020)]{Higham2020handbook}
+Higham, N.~J. (2020).
+\newblock {\em Handbook of Writing for the Mathematical Sciences}.
+\newblock Society for Industrial and Applied Mathematics, Philadelphia, PA, 3
+  edition.
+\newblock Disponível em: \url{https://doi.org/10.1137/1.9781611976106}.
+
+\bibitem[Holmboe {\em et~al}.(2001)]{holmboe2001research}
+Holmboe, C., McIver, L., \& George, C.~E. (2001).
+\newblock Research agenda for computer science education.
+\newblock In Kadoda, G., editor, {\em Proceedings of the 13th Annual Workshop
+  of the Psychology of Programming Interest Group}, pages 207--223, Sheffield
+  Hallam University.
+
+\bibitem[Inmetro \& IPQ(2025)]{Inmetro2025SI}
+Inmetro \& IPQ (2025).
+\newblock {\em O Sistema Internacional de Unidades ({SI})}.
+\newblock Instituto Nacional de Metrologia, Qualidade e Tecnologia (IMETRO),
+  Instituto Português da Qualidade (IPQ), Brasília, DF, BR / Caparica, PT, 9
+  edition.
+\newblock 2ª edição da tradução luso-brasileira.
+
+\bibitem[Jaques {\em et~al}.(2020a)]{mpcie_vol1_concepcao_pesquisa}
+Jaques, P.~A., Pimentel, M., Siqueira, S., \& Bittencourt, I.~I., editors
+  (2020a).
+\newblock {\em Metodologia de Pesquisa Científica em Informática na
+  Educação: Concepção de Pesquisa}.
+\newblock N.~1 in Série Metodologia de Pesquisa em Informática na Educação.
+  SBC, Porto Alegre.
+
+\bibitem[Jaques {\em et~al}.(2020b)]{mpcie_vol2_pesquisa_quanti}
+Jaques, P.~A., Siqueira, S., Bittencourt, I.~I., \& Pimentel, M., editors
+  (2020b).
+\newblock {\em Metodologia de Pesquisa Científica em Informática na
+  Educação: Abordagem Quantitativa}.
+\newblock N.~2 in Série Metodologia de Pesquisa em Informática na Educação.
+  SBC, Porto Alegre.
+
+\bibitem[Kitchenham {\em et~al}.(2023a)]{Kitchenham2023_SEGRESS}
+Kitchenham, B., Madeyski, L., \& Budgen, D. (2023a).
+\newblock {SEGRESS}: {S}oftware {E}ngineering {G}uidelines for {RE}porting
+  {S}econdary {S}tudies.
+\newblock {\em IEEE Transactions on Software Engineering}, 49(3):1273--1298.
+  DOI:
+  \textcolor{darkblue}{\href{https://doi.org/10.1109/TSE.2022.3174092}{10.1109/TSE.2022.3174092}}.
+
+\bibitem[Kitchenham {\em et~al}.(2023b)]{Kitchenham2023_SEGRESS_supp}
+Kitchenham, B., Madeyski, L., \& Budgen, D. (2023b).
+\newblock Supplementary {M}aterial for {SEGRESS}: {S}oftware {E}ngineering
+  {G}uidelines for {RE}porting {S}econdary {S}tudies.
+\newblock Online:
+  \url{https://madeyski.e-informatyka.pl/download/SEGRESS22supplement.pdf}.
+\newblock Supplementary material.
+
+\bibitem[Knuth {\em et~al}.(1989)]{Knuth1989mathematical}
+Knuth, D.~E., Larrabee, T., \& Roberts, P.~M. (1989).
+\newblock {\em Mathematical Writing}.
+\newblock N.~14 in MAA Notes. Mathematical Association of America, Washington,
+  D.C.
+\newblock Disponível em:
+  \url{https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf}.
+
+\bibitem[Moskovitz(2023)]{Moskovitz2023}
+Moskovitz, C. (2023).
+\newblock Beyond ``{See Figure 1}''---{A} heuristic for writing about figures
+  and tables.
+\newblock {\em Journal of College Science Teaching}, 52(3):67--74. DOI:
+  \textcolor{darkblue}{\href{https://doi.org/10.1080/0047231X.2023.12290702}{10.1080/0047231X.2023.12290702}}.
+
+\bibitem[Nundy {\em et~al}.(2022)]{abstract_Nundy2022}
+Nundy, S., Kakar, A., \& Bhutta, Z.~A. (2022).
+\newblock How to write an abstract?
+\newblock In {\em How to Practice Academic Medicine and Publish from Developing
+  Countries? A Practical Guide}, pages 179--184. Springer Nature Singapore,
+  Singapore. DOI:
+  \textcolor{darkblue}{\href{https://doi.org/10.1007/978-981-16-5248-6\_15}{10.1007/978-981-16-5248-6\_15}}.
+
+\bibitem[Pimentel {\em et~al}.(2020)]{mpcie_vol1_cap5_design_science_research}
+Pimentel, M., Filippo, D., \& Santoro, F.~M. (2020).
+\newblock {Design Science Research}: fazendo pesquisas científicas rigorosas
+  atreladas ao desenvolvimento de artefatos computacionais projetados para a
+  educação.
+\newblock In Jaques, P.~A., Pimentel, M., Siqueira, S., \& Bittencourt, I.~I.,
+  editors, {\em Metodologia de Pesquisa Científica em Informática na
+  Educação: Concepção de Pesquisa}, n.~1 in Série Metodologia de Pesquisa
+  em Informática na Educação. SBC, Porto Alegre.
+
+\bibitem[Pimentel \& Santos(2021)]{mpcie_vol3_pesquisa_quali}
+Pimentel, M. \& Santos, E.~O., editors (2021).
+\newblock {\em Metodologia de Pesquisa Científica em {I}nformática na
+  {E}ducação: Abordagem Qualitativa}.
+\newblock N.~3 in Série Metodologia de Pesquisa em Informática na Educação.
+  SBC, Porto Alegre.
+
+\bibitem[Reis {\em et~al}.(2021)]{mpcie_vol3_cap8_analise_hermeneutica}
+Reis, L.~R., Rios, J.~A., \& Santos, A.~V. (2021).
+\newblock Análise hermenêutica: compreendendo a intepretação...
+\newblock In Pimentel, M. \& Santos, E.~O., editors, {\em Metodologia de
+  Pesquisa Científica em Informática na Educação: Abordagem Qualitativa},
+  n.~3 in Série Metodologia de Pesquisa em Informática na Educação. SBC,
+  Porto Alegre.
+
+\bibitem[Sassi(2020a)]{mpcie_vol2_cap9_descritiva}
+Sassi, G.~P. (2020a).
+\newblock Introdução à estatística descritiva para pesquisas em
+  {I}nformática na {E}ducação.
+\newblock In Jaques, P.~A., Siqueira, S., Bittencourt, I.~I., \& Pimentel, M.,
+  editors, {\em Metodologia de Pesquisa Científica em Informática na
+  Educação: Abordagem Quantitativa}, n.~2 in Série Metodologia de Pesquisa
+  em Informática na Educação. SBC, Porto Alegre.
+
+\bibitem[Sassi(2020b)]{mpcie_vol2_cap10_inferencial}
+Sassi, G.~P. (2020b).
+\newblock Introdução à estatística inferencial para pesquisas em
+  {I}nformática na {E}ducação.
+\newblock In Jaques, P.~A., Siqueira, S., Bittencourt, I.~I., \& Pimentel, M.,
+  editors, {\em Metodologia de Pesquisa Científica em Informática na
+  Educação: Abordagem Quantitativa}, n.~2 in Série Metodologia de Pesquisa
+  em Informática na Educação. SBC, Porto Alegre.
+
+\bibitem[{SBC}(2024)]{SBC2024conduta_pt}
+{SBC} (2024).
+\newblock Código de conduta para autores em publicações da {SBC}.
+\newblock SBC OpenLib (SOL):
+  \url{https://sol.sbc.org.br/index.php/indice/conduta}.
+\newblock Sociedade Brasileira de Computação.
+
+\bibitem[{SBC}(2025)]{sbc2025panorama}
+{SBC} (2025).
+\newblock {\em Panorama Demográfico da Sociedade Brasileira de Computação:
+  Resultados do Questionário com as Pessoas Associadas}.
+\newblock Relatórios Técnicos da CIDE. Sociedade Brasileira de Computação
+  (SBC), Porto Alegre, RS, Brasil.
+\newblock Relatório Técnico da Comissão para Inclusão, Diversidade e
+  Equidade (CIDE).
+
+\bibitem[Souza {\em et~al}.(2021)]{mpcie_vol3_cap7_analise_discurso}
+Souza, E.~P., Pereira, C.~P., \& Garcia, R.~S. (2021).
+\newblock Análise dialógica do discurso em pesquisas na área da
+  {I}nformática na {E}ducação.
+\newblock In Pimentel, M. \& Santos, E.~O., editors, {\em Metodologia de
+  Pesquisa Científica em Informática na Educação: Abordagem Qualitativa},
+  n.~3 in Série Metodologia de Pesquisa em Informática na Educação. SBC,
+  Porto Alegre.
+
+\bibitem[{UNESCO}(2022)]{UNESCO2022pt}
+{UNESCO} (2022).
+\newblock Recomendação da {UNESCO} sobre ciência aberta.
+\newblock \url{https://doi.org/10.54677/XFFX3334}.
+
+\bibitem[Wilkinson {\em et~al}.(2016)]{FAIRprinciples2016}
+Wilkinson, M.~D., Dumontier, M., Aalbersberg, I.~J., Appleton, G., Axton, M.,
+  Baak, A., Blomberg, N., Boiten, J.-W., {da Silva Santos}, L.~B., Bourne,
+  P.~E., Bouwman, J., Brookes, A.~J., Clark, T., Crosas, M., Dillo, I., Dumon,
+  O., Edmunds, S., Evelo, C.~T., Finkers, R., Gonzalez-Beltran, A., Gray, A.
+  J.~G., Groth, P., Goble, C., Grethe, J.~S., Heringa, J., {`t Hoen}, P. A.~C.,
+  Hooft, R., Kuhn, T., Kok, R., Kok, J., Lusher, S.~J., Martone, M.~E., Mons,
+  A., Packer, A.~L., Persson, B., Rocca-Serra, P., Roos, M., {van Schaik}, R.,
+  Sansone, S.-A., Schultes, E., Sengstag, T., Slater, T., Strawn, G., Swertz,
+  M.~A., Thompson, M., {van der Lei}, J., {van Mulligen}, E., Velterop, J.,
+  Waagmeester, A., Wittenburg, P., Wolstencroft, K., Zhao, J., \& Mons, B.
+  (2016).
+\newblock The {FAIR} guiding principles for scientific data management and
+  stewardship.
+\newblock {\em Scientific Data}, 3:160018. DOI:
+  \textcolor{darkblue}{\href{https://doi.org/10.1038/sdata.2016.18}{10.1038/sdata.2016.18}}.
+
+\bibitem[Wohlin {\em et~al}.(2012)]{Wohlin2012}
+Wohlin, C., Runeson, P., H{\"o}st, M., Ohlsson, M.~C., Regnell, B., \&
+  Wessl{\'e}n, A. (2012).
+\newblock {\em Experimentation in Software Engineering}.
+\newblock Springer, Berlin, Heidelberg, 2 edition.
+
+\bibitem[{World Wide Web Consortium (W3C)}(2023)]{W3C2023wcag22}
+{World Wide Web Consortium (W3C)} (2023).
+\newblock Web content accessibility guidelines ({WCAG}) 2.2.
+\newblock Recomendação W3C.
+\newblock Disponível em: \url{https://www.w3.org/TR/WCAG22/}. Atualizado em 12
+  dez.\ 2024.
+
+\end{thebibliography}
